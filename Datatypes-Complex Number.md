@@ -13,6 +13,7 @@ To write a Python program that reads two integers, creates a complex number usin
 
 ## 💻 Program
 a = int(input("Enter the real part: "))
+
 b = int(input("Enter the imaginary part: "))
 
 x = complex(a, b)
@@ -23,7 +24,9 @@ print(x.imag)
 
 ## Output
 Enter the real part: 3
+
 Enter the imaginary part: 4
+
 (3+4j)
 3.0
 4.0
