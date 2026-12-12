@@ -24,7 +24,6 @@ print("a is", a)
 print("b is", b)
 print("c:", c)
 print("d:", d)
-
 ## Output
 a is False
 b is True
