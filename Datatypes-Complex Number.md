@@ -19,7 +19,9 @@ b = int(input("Enter the imaginary part: "))
 x = complex(a, b)
 
 print(x)
+
 print(x.real)
+
 print(x.imag)
 
 ## Output
@@ -28,7 +30,9 @@ Enter the real part: 3
 Enter the imaginary part: 4
 
 (3+4j)
+
 3.0
+
 4.0
 ## Result
 The program creates a complex number from two integers and prints the number, its real part, and its imaginary part.
