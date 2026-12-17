@@ -13,21 +13,17 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 ```
-a=0==True
-b=False==False
-c=True+True
-d=False+9
-print("a is",a)
-print("b is",b)
-print("c: ",c)
-print("d: ",d)
+a = int(input("Enter an integer: "))
+
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
 ```
 ## Output
 ```
-a is False
-b is True
-c: 2
-d: 9
+Enter an integer: 7
+ODD
 ```
 ## Result
 The program evaluates the given Boolean and arithmetic expressions and prints their results.
