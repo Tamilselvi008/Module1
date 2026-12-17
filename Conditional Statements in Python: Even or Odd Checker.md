@@ -12,30 +12,22 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
+```
 a=0==True
-
 b=False==False
-
 c=True+True
-
 d=False+9
-
-
 print("a is",a)
-
 print("b is",b)
-
 print("c: ",c)
-
 print("d: ",d)
-
+```
 ## Output
+```
 a is False
-
 b is True
-
 c: 2
-
 d: 9
+```
 ## Result
 The program evaluates the given Boolean and arithmetic expressions and prints their results.
